@@ -232,6 +232,6 @@ System.out.println("Hola, " + nombre);</pre>
 </footer>
 
 <script src="landing/scripts/script.js"></script>
-<script>(function(){var url="https://cms-vio.duckdns.org/metrics/api/v1/events",body={"site_id": "landing", "page_path": "/", "event_type": "page_view"};try{if(navigator.sendBeacon){navigator.sendBeacon(url,new Blob([body],{type:'application/json'}));return;}fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:body,keepalive:true});}catch(e){}})();</script>
+<script>(function(){var url="https://cms-vio.duckdns.org/metrics/api/v1/events",body={"site_id": "landing", "page_path": "/", "event_type": "page_view"};try{if(navigator.sendBeacon){navigator.sendBeacon(url,new Blob([JSON.stringify(body)],{type:'application/json'}));return;}fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),keepalive:true});}catch(e){}})();</script>
 </body>
 </html>
